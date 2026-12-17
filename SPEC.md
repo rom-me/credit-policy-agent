@@ -47,5 +47,6 @@ Python 3.12, uv, FastAPI, anthropic SDK, Pydantic v2, pydantic-settings, Postgre
 3. RAG with pgvector as the `search_policy` tool. Done: decisions cite existing clause ids.
 4. Tracing, prompt caching, retries. Done: `/trace/{id}` shows every step with tokens and latency.
 5. Evals and README with the metrics table. Done: `run_evals.py` runs on two models.
-6. CI on GitHub Actions: lint + tests on every push.
-7. LangGraph alternative and comparison in the README.
+6. LangGraph alternative and comparison in the README. Done: `alternatives/langgraph/` runs on the same evals; README table compares both.
+7. CI on GitHub Actions: lint + tests on every push.
+8. Kubernetes: deploy to a local cluster (kind). Done: manifests in `k8s/`, `POST /decide` answers through the cluster.
